@@ -1,6 +1,6 @@
 # Gym Tracker - Startguide
 
-## 📋 Förutsättningar
+##  Förutsättningar
 
 - **Python 3.8+** (för backend)
 - **Node.js 18+** (för frontend)
@@ -56,12 +56,12 @@ MONGODB_COLLECTION_NAME=workouts
 
 ### 6. Starta backend-servern
 ```bash
-uvicorn main:app --reload --port 8000
+uvicorn main:app --reload --port 8001
 ```
 
-Backend körs nu på: **http://localhost:8000**
+Backend körs nu på: **http://localhost:8001**
 
-Du kan testa API:t på: **http://localhost:8000/docs** (Swagger UI)
+Du kan testa API:t på: **http://localhost:8001/docs** (Swagger UI)
 
 ---
 
@@ -90,7 +90,7 @@ Frontend körs nu på: **http://localhost:5173**
 
 ## Verifiera att allt fungerar
 
-1. **Backend:** Öppna http://localhost:8000/docs - du ska se Swagger UI
+1. **Backend:** Öppna http://localhost:8001/docs - du ska se Swagger UI
 2. **Frontend:** Öppna http://localhost:5173 - du ska se Workout-sidan
 3. **Testa flödet:**
    - Klicka på "START AN EMPTY WORKOUT"
@@ -112,7 +112,7 @@ Frontend körs nu på: **http://localhost:5173**
 - Ta bort `node_modules` och kör `npm install` igen
 
 ### CORS-fel
-- Kontrollera att backend körs på port 8000
+- Kontrollera att backend körs på port 8001
 - Kontrollera att frontend körs på port 5173
 - Backend är redan konfigurerad att tillåta requests från localhost:5173
 
